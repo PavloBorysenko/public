@@ -1,0 +1,4 @@
+<?php
+
+\Breakdance\Themeless\outputFootHtml();
+

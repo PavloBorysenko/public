@@ -1,0 +1,71 @@
+# ===================================
+# WordPress Core Files
+# ===================================
+wp-admin/
+wp-includes/
+.well-known/
+
+# WordPress root files
+/*.php
+/*.html
+/*.txt
+*.log
+*.zip
+
+# Important: Always ignore wp-config
+!wp-config-sample.php
+wp-config.php
+
+# Ignore debug log
+wp-content/debug.log
+
+# ===================================
+# WordPress Content - Universal Approach
+# ===================================
+# Ignore everything in wp-content by default
+wp-content/*
+
+# EXCEPT themes and plugins directories (we'll whitelist specific ones)
+!wp-content/themes/
+!wp-content/plugins/
+
+# Now ignore all themes and plugins
+wp-content/themes/*
+wp-content/plugins/*
+
+# ===================================
+# Themes - Whitelist Only Custom
+# ===================================
+!wp-content/themes/breakdance-zero-theme-master/
+
+# ===================================
+# Plugins - Whitelist Only Custom
+# ===================================
+!wp-content/plugins/at-rest-ads-scheduler/
+!wp-content/plugins/at-rest-filter/
+!wp-content/plugins/at-rest-show-ads/
+
+# ===================================
+# Optional: MU Plugins (if needed)
+# ===================================
+# Uncomment these lines if you have custom mu-plugins:
+# !wp-content/mu-plugins/
+# wp-content/mu-plugins/*
+# !wp-content/mu-plugins/your-custom-plugin.php
+
+# ===================================
+# IDE and System Files
+# ===================================
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===================================
+# Node modules (if using npm/yarn)
+# ===================================
+node_modules/
+package-lock.json
+yarn.lock
